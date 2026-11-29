@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T07:25:37.701760+00:00",
-  "count": 294,
+  "generated_at": "2026-11-29T06:57:28.298113+00:00",
+  "count": 295,
   "contributors": [
     {
       "login": "0xpierre-dev",
@@ -1734,6 +1734,12 @@
       "login": "yonilerner",
       "html_url": "https://github.com/yonilerner",
       "avatar_url": "https://avatars.githubusercontent.com/u/278810?v=4",
+      "type": "User"
+    },
+    {
+      "login": "Yue-Ra",
+      "html_url": "https://github.com/Yue-Ra",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7745552?v=4",
       "type": "User"
     },
     {
