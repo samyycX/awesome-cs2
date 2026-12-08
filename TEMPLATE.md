@@ -141,6 +141,9 @@ These are the websites with resources that you might need to check during develo
   *A project that compiles typescript codes into .vts_c files that can run in cs2 scripting engine.*\
   *Also provide documentation for current SourceTS API.*
 
+- **[CS2 Toolkit](https://github.com/Starfie1d1272/cs2-toolkit)**\
+  *Open-source TypeScript libraries and versioned JSON snapshots for CS2 map calibrations, weapon/economy metadata, WebGL 2 live/replay radar rendering, and zero-dependency GSI parsing/receiving.*
+
 # Communities
 - **[Alliedmodders Discord](https://discord.com/invite/HUc67zN)**\
   *Official discord for alliedmodders, you can find discussions about metamod and sdk here.*
