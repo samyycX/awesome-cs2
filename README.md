@@ -4,7 +4,7 @@
   An awesome list for all available cs2 development information, including modding frameworks, development resources, plugins and etc.
 </p>
 <p>
-  Last Sync: <strong>2026/12/09 10:54:39</strong>
+  Last Sync: <strong>2026/12/09 18:43:22</strong>
 </p>
 <p>
   Project Uptime: <strong>1 year</strong>
@@ -140,6 +140,9 @@ These are the websites with resources that you might need to check during develo
 - **[S2TS](https://s2ts.net/)**\
   *A project that compiles typescript codes into .vts_c files that can run in cs2 scripting engine.*\
   *Also provide documentation for current SourceTS API.*
+
+- **[CS2 Toolkit](https://github.com/Starfie1d1272/cs2-toolkit)**\
+  *Open-source TypeScript libraries and versioned JSON snapshots for CS2 map calibrations, weapon/economy metadata, WebGL 2 live/replay radar rendering, and zero-dependency GSI parsing/receiving.*
 
 # Communities
 - **[Alliedmodders Discord](https://discord.com/invite/HUc67zN)**\
