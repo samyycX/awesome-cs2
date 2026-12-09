@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:40:58.477458+00:00",
-  "count": 296,
+  "generated_at": "2026-12-09T10:54:31.419356+00:00",
+  "count": 297,
   "contributors": [
     {
       "login": "0xpierre-dev",
@@ -1566,6 +1566,12 @@
       "login": "TheR00st3r",
       "html_url": "https://github.com/TheR00st3r",
       "avatar_url": "https://avatars.githubusercontent.com/u/1764864?v=4",
+      "type": "User"
+    },
+    {
+      "login": "therealguillermo",
+      "html_url": "https://github.com/therealguillermo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58755015?v=4",
       "type": "User"
     },
     {
