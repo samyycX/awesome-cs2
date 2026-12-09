@@ -382,5 +382,9 @@
   {
     "repo": "sink3x/cs2-server-admin-plugin",
     "desc": "Companion plugin for a CS2 web admin panel: in-game !menu, sounds, team names and logos, clan tags and map cleanup."
+  },
+  {
+    "repo": "rconx/RconixAgent",
+    "desc": "Connects your CS2 servers to Rconix, a web panel for live monitoring, a browser RCON console, project-wide bans across servers, staff roles and player analytics."
   }
 ]
