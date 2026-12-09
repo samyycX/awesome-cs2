@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T10:54:31.419356+00:00",
-  "count": 297,
+  "generated_at": "2026-12-09T18:43:14.244201+00:00",
+  "count": 299,
   "contributors": [
     {
       "login": "0xpierre-dev",
@@ -1017,6 +1017,12 @@
       "type": "User"
     },
     {
+      "login": "Munoon",
+      "html_url": "https://github.com/Munoon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43534008?v=4",
+      "type": "User"
+    },
+    {
       "login": "NaathySz",
       "html_url": "https://github.com/NaathySz",
       "avatar_url": "https://avatars.githubusercontent.com/u/97997774?v=4",
@@ -1279,6 +1285,12 @@
       "html_url": "https://github.com/rcon420",
       "avatar_url": "https://avatars.githubusercontent.com/u/47292145?v=4",
       "type": "User"
+    },
+    {
+      "login": "rconx",
+      "html_url": "https://github.com/rconx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/348780151?v=4",
+      "type": "Organization"
     },
     {
       "login": "rdfortega",
