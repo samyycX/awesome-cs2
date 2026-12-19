@@ -386,5 +386,25 @@
   {
     "repo": "rconx/RconixAgent",
     "desc": "Connects your CS2 servers to Rconix, a web panel for live monitoring, a browser RCON console, project-wide bans across servers, staff roles and player analytics."
+  },
+  {
+    "repo": "naknemo/cs2-server-plugins",
+    "desc": "A set of small standalone plugins: retakes extras, deathmatch commands, instant defuse, wall signs, AFK team pick and live status as JSON."
+  },
+  {
+    "repo": "naknemo/cs2-workshop-map-cycle",
+    "desc": "Map rotation with Workshop and official maps in one list, RTV, nominations, and a vote for the next map before the match ends."
+  },
+  {
+    "repo": "naknemo/cs2-auto-demo",
+    "desc": "Records a SourceTV demo whenever real players are on, with a text file that lists every kill and its demo tick."
+  },
+  {
+    "repo": "naknemo/cs2-smooth-bots",
+    "desc": "Keeps a few bots while the server is empty and adds the rest one at a time, so the first player joins without a freeze."
+  },
+  {
+    "repo": "naknemo/cs2-bot-trash-talk",
+    "desc": "Bots talk in chat to the player they just fought, and answer back."
   }
 ]
