@@ -386,5 +386,9 @@
   {
     "repo": "rconx/RconixAgent",
     "desc": "Connects your CS2 servers to Rconix, a web panel for live monitoring, a browser RCON console, project-wide bans across servers, staff roles and player analytics."
+  },
+  {
+    "repo": "ziiipfile/cs2-round-end-sound",
+    "desc": "Plays music at round end with separate T/CT/map-end playlists, per-player volume and an in-game WASD settings menu; includes a script that turns a music folder into Workshop addon sound events."
   }
 ]
