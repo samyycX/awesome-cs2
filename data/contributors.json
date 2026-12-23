@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T06:23:07.227335+00:00",
-  "count": 300,
+  "generated_at": "2026-12-23T05:42:19.755615+00:00",
+  "count": 302,
   "contributors": [
     {
       "login": "0xpierre-dev",
@@ -18,6 +18,12 @@
       "login": "1Mack",
       "html_url": "https://github.com/1Mack",
       "avatar_url": "https://avatars.githubusercontent.com/u/60943107?v=4",
+      "type": "User"
+    },
+    {
+      "login": "2oaJ",
+      "html_url": "https://github.com/2oaJ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125441070?v=4",
       "type": "User"
     },
     {
@@ -402,6 +408,12 @@
       "login": "ELDment",
       "html_url": "https://github.com/ELDment",
       "avatar_url": "https://avatars.githubusercontent.com/u/79680886?v=4",
+      "type": "User"
+    },
+    {
+      "login": "elmoamedeo",
+      "html_url": "https://github.com/elmoamedeo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38795528?v=4",
       "type": "User"
     },
     {
